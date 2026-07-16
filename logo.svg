@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Chargebee</title>
+  <desc id="desc">A friendly bee icon for Chargebee billing tools</desc>
+  <rect width="64" height="64" rx="14" fill="#f5c542"/>
+  <path d="M19 27c-7-7-12-2-10 5 1 4 5 7 11 7" fill="#fff4bd" stroke="#16213e" stroke-width="3"/>
+  <path d="M45 27c7-7 12-2 10 5-1 4-5 7-11 7" fill="#fff4bd" stroke="#16213e" stroke-width="3"/>
+  <path d="M32 19c-7 0-12 6-12 15 0 10 5 16 12 16s12-6 12-16c0-9-5-15-12-15Z" fill="#f8d34f" stroke="#16213e" stroke-width="3"/>
+  <path d="M21 29h22M21 37h22M24 45h16" stroke="#16213e" stroke-width="4"/>
+  <circle cx="28" cy="25" r="2" fill="#16213e"/>
+  <circle cx="36" cy="25" r="2" fill="#16213e"/>
+  <path d="M28 15c1-4 3-5 4-5s3 1 4 5M30 10l-2-3M34 10l2-3" fill="none" stroke="#16213e" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
